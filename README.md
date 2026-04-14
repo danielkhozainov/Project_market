@@ -1,7 +1,5 @@
 # Project_market
-Учебный проект выполнен в `Jupyter Notebook`
 
-Использованы библиотеки `pandas`, `numpy`, `re`, `matplotlib.pyplot`, `seaborn`, `phik`
 
 # Marker-research
 
